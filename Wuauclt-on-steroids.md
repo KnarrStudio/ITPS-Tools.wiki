@@ -9,6 +9,6 @@ The idea behind this is if you have to go to a system due to an issue with updat
 
 ### Script command-lets:
 * 
-* Shutdown 
+* Shutdown /r
 
 
