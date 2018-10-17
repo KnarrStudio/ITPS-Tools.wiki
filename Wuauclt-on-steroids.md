@@ -1,6 +1,6 @@
 The idea behind this is if you have to go to a system due to an issue with updates not being installed. You are going to have to do a few things to get them up to date.  
 
-*The script should:
+* The script should:
  ** Test to see if the client is waiting for a restart and restart if needed.
  ** After the restart, check status
  ** Check the client’s registry, open the HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Auto Update\Results registry key. 
