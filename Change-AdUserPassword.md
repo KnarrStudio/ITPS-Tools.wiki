@@ -15,10 +15,15 @@ The System Engineer or Admin who has the occasional user drive by and needs an a
 
 ## Current Code as of this edit
 `#Requires -RunAsAdministrator`
+
 `#Requires -Module ActiveDirectory`
+
 `$LockedOutAccountBoxColor = 'Yellow'`
+
 `$LockedOutAccountBox = '------- Locked Out Accounts -----------'`
+
 `$DefaultPassword = '1qaz@WSX3edc!QAZ'`
+
 `Write-Host $LockedOutAccountBox -ForegroundColor $LockedOutAccountBoxColor `
 `Search-AdAccount -Lockedout`
 `Write-Host $LockedOutAccountBox -ForegroundColor $LockedOutAccountBoxColor `
