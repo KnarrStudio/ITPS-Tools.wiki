@@ -1,0 +1,1 @@
+How often have you received a call where the user at the other end of the says "The Internet is down!".  The you try to walk them through a ipconifg > ping session, only to have to go to the user's office.  The purpose of this is to be able to get the user at the desktop to give more information Than they would normally give.  
