@@ -1,4 +1,6 @@
-_This is not intended for the general population. I do have one that can be used by the GP, and only unlocks the account_  
+_This is not intended for the general population. I do have one that can be used by the GP, and only unlocks their account_  
+
+[Change-AdUserPassword](https://github.com/KnarrStudio/ITPS-Tools/blob/master/Modules/Change-AdUserPassword.ps1)
 
 ### Who is it for
 The System Engineer or Admin who has the occasional user drive by and needs an account unlock/reset.
@@ -17,3 +19,4 @@ The System Engineer or Admin who has the occasional user drive by and needs an a
 * Pass a password to override the default
 * Pull a "secret" from the user's AD account to use as a seed for over the phone resets
 * Pass an "Unlock" or "change" switch
+
