@@ -14,7 +14,7 @@ It is a simple output to the screen:
 `Able to see the Gateway: True`
 
 ## Example
-`SelfHelpTroubleshooting.ps1`
+`Get-SelfHelp.ps1` -ScreenOnly
 
 ## Future versions
 1. More information that can be read by the user either on the console or to a new notepad file
@@ -27,3 +27,6 @@ It is a simple output to the screen:
 8. Verify DHCP is on
 9. Possibly set an IP Address and ping the DHCP server.
 10. Ping a range of servers that it knows about.  Maybe from NBTSTAT?
+11. Outputs to console and generates a report unless the '-ScreenOnly' switch is on.
+12. Displays last reboot time
+13. Are Updates pending?
