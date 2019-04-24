@@ -4,6 +4,12 @@ You try to walk them through a ipconifg > ping session, only to have to walk or 
 
 Scripts like this and others are what **Self Help** is about.  
 
+## Current Scripts
+* Compare-Folders.ps1 - Compare two folders
+* Repair-FolderRedirection.ps1 - Repair Folder Redirection on a local machine and copy the local files to the redirected location.
+* SelfHelpTroubleshooting.ps1 - This is a work in progress
+* Test-TheInternet_NetworkTroubleshooting.ps1 - Used to diagnose issues with your network connection.
+
 ## Who is it for
 The purpose of this is to be able to get the user at the desktop to give more information Than they would normally give.  
 
