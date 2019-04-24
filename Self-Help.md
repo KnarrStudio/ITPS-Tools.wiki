@@ -22,7 +22,7 @@ It is a simple output to the screen:
 `Able to see the Gateway: True`
 
 ## Example
-`Get-SelfHelp.ps1` -ScreenOnly
+`Test-TheInternet_NetworkTroubleshooting.ps1` -ScreenOnly
 
 ## Future versions
 1. More information that can be read by the user either on the console or to a new notepad file
