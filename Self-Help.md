@@ -2,6 +2,8 @@
 How often have you received a call where the user at the other end of the says "The Internet is down!".  
 You try to walk them through a ipconifg > ping session, only to have to walk or drive to the user's office just to find out they are in Airplane mode.  
 
+Scripts like this and others are what **Self Help** is about.  
+
 ## Who is it for
 The purpose of this is to be able to get the user at the desktop to give more information Than they would normally give.  
 
@@ -30,3 +32,6 @@ It is a simple output to the screen:
 11. Outputs to console and generates a report unless the '-ScreenOnly' switch is on.
 12. Displays last reboot time
 13. Are Updates pending?
+
+## Link
+[https://github.com/KnarrStudio/ITPS-Tools/tree/master/Self-Help](https://github.com/KnarrStudio/ITPS-Tools/tree/master/Self-Help)
